@@ -6,25 +6,25 @@ Questions 1-8 are important and ideally you should read them carefully now. For 
 
 ## 2. What do I need to do to assure my place on the course?
 
-By **September ??th** at the latest, upload ALL required **funding eligibility** documents on the Springboard portal. This [is the springboard portal site to use for this ](https://springboardcourses.ie/), and the features you need will be available on the SB portal from when you accepted your offer. In respect of a payslip or returner declaration, these must be ***dated*** only within 6 weeks of course start i.e. from August 21st and uploaded to the portal then. For applicants who have already uploaded some of these documents, please complete the remainder now.  **All** applicants must upload a redacted payslip OR employer letter dated from August 21st to validate *current* employment status to complete enrolment.
+By **September 17th** at the latest, upload ALL required **funding eligibility** documents on the Springboard portal. This [is the springboard portal site to use for this ](https://springboardcourses.ie/), and the features you need will be available on the SB portal from when you accepted your offer. In respect of a payslip or returner declaration, these must be ***dated*** only within 6 weeks of course start i.e. from August 18th and uploaded to the portal then. For applicants who have already uploaded some of these documents, please complete the remainder now.  **All** applicants must upload a redacted payslip OR employer letter dated from August 18th to validate *current* employment status to complete enrolment.
 
 ## 3. When & how do I pay the fees?
 
-For Springboard Students, a fee of ?? must be paid as a once-off up front payment. This represents 10% of the course fee, the remainder is paid by Springboard.
+For Springboard Students, a fee of €410 must be paid as a once-off up front payment. This represents 10% of the course fee, the remainder is paid by Springboard.
 
 SETU Finance will be in contact with you in due course to arrange payment.
 
-Please note ‘returner’ applicants are exempt from the fee payment of ??. If you have  queries please contact Joan at [joan.mangan@setu.ie](mailto:joan.mangan@setu.ie) 
+Please note ‘returner’ applicants are exempt from the fee payment. If you have queries please contact Joan at [joan.mangan@setu.ie](mailto:joan.mangan@setu.ie) 
 
 ## 4. I have accepted the offer, what happens next?
 
-By September ??, please also do the following:
+By September 25th, please also do the following:
 
 - Sign up and in to our Slack organisation (Q.6)
 - Sign up for a Github account (Q.7)
 
 
-When all funding eligibility documents are validated on the Springboard portal you will receive the SETU registration instructions. Please upload all funding eligibility documents now.  All payslips and signed Returner letters will need to be dated **from August ??**.  Only for those in receipt of DSP payments, the payment verification (payment slip) must be dated **from August ??**.
+When all funding eligibility documents are validated on the Springboard portal you will receive the SETU registration instructions. Please upload all funding eligibility documents now.  All payslips and signed Returner letters will need to be dated **from Sept 15th ??**.  Only for those in receipt of DSP payments, the payment verification (payment slip) must be dated **from Sept 15th**
 
 You will receive a SETU email with your student number, email address and SETU network access details. You will use these credentials to access other services, which we will introduce as needed, so please take careful note of them.
 
@@ -38,7 +38,7 @@ If you do not have a reasonably modern laptop, you will need one almost immediat
 
 Almost all communications, learning, administrative and social communication will take place on the Slack platform. If you are unfamiliar with Slack – please take a few minutes to familiarise yourself with the basics [here](https://slack.com/intl/en-ie/help/articles/115004071768-What-is-Slack-) . You can join the programme Slack Workspace for the course by clicking on this invitation here:
 
-- [SETU Cert Comp Sci 2025 Slack](TBD)
+- [SETU Cert Comp Sci 2025 Slack](https://join.slack.com/t/setu-comp-sci-25/shared_invite/zt-3cwzmyccz-jtwzW_K_pdcVxiaI5L69Bg)
 
 The signup / sign in steps are relatively straightforward. Feel free to use your personal email - this email will not not be revealed to other Slack members. Please configure your profile within Slack as soon as you are signed in.  We ask that you set your profile to contain your **correct full name in** addition to a **suitable representative profile image** of yourself. Once we have everyone on board with Slack, all communications will be via this medium. These may be general communications, module specific discussions or direct messages (DMs). Slack can be accessed via the web, dedicated desktop applications, tablet and mobile applications. We recommend that you install the Slack application on both your workstation and your phone.
 
@@ -54,14 +54,14 @@ Moodle is a SETU E-Learning Platform used for Assignment Submission, feedback an
 
 ## 9. Do I have to attend Online Induction?
 
-The course team expect that all students starting the programme in 2025 will attend this important workshop, to take place **on Zoom on Friday ??**. 
+The course team expect that all students starting the programme in 2025 will attend this important workshop, to take place **on Zoom on Thursday 25th at 12pm**. 
 
-The event commences at ?? am, concluding at ?? pm. You will find the agenda [here](https://tutors.dev/course/setu-cert-comp-sci-2025-workshop-1). If for any reason you cannot attend, please make immediate contact with the course team.
+The event commences at 12pm, concluding at 2.12pm. You will find the agenda [here](https://tutors.dev/course/setu-cert-comp-sci-2025-workshop-1). If for any reason you cannot attend, please make immediate contact with the course team.
 
 ## 10. How will I access the Online Induction?
 
-??
-[link](??)
+We will send up a link beforehand, but you will also find it  
+[here](https://tutors.dev/course/setu-cert-comp-sci-2025-workshop-1)
 
 ## 11. What should I have done in advance of attending the Induction?
 
@@ -78,7 +78,7 @@ All course material will be published on [this site](https://tutors.dev/course/s
 
 ## 13. Where do I learn about the features of the programme website?
 
-This programme web site is designed to be 'discoverable' - i.e. navigating & experimenting with the site should be sufficient to master it. We will review all web resources during Workshop 1 (Induction). In advance, you might find [this introduction useful.](https://tutors.dev/talk/setu-cert-comp-sci-2025-workshop-1/unit-1/talk-2-course-webs)
+This programme web site is designed to be 'discoverable' - i.e. navigating & experimenting with the site should be sufficient to master it. We will review all web resources during Induction. In advance, you might find [this introduction useful.](https://tutors.dev/talk/setu-hdip-comp-sci-2025-workshop-1-3/unit-1/talk-2-course-webs)
 
 ## 14. Is there a calendar/timetable for the programme?
 
@@ -88,8 +88,8 @@ Yes, you can find it [here](https://tutors.dev/course/wit-cert-comp-sci-2025-sem
 
 Each module may have differing requirements. These are specific instruction for the first 2 modules:
 
-- [Web Development I](https://tutors.dev/lab/setu-cert-comp-sci-2025-web-dev-1/topic-00-overview/unit-a-course-review/book-a)
-- [Programming](https://tutors.dev/lab/setu-cert-comp-sci-2025-programming/topic-00-induction/book-induction)
+- [Web Development I](https://tutors.dev/course/setu-cert-comp-sci-2025-web-dev-1)
+- [Programming](https://tutors.dev/topic/setu-cert-comp-sci-2025-programming/topic-00-induction)
 
 Please complete these labs above in advance of Induction.
 
